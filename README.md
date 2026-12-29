@@ -1,65 +1,74 @@
-# Miriam Habit Tracker App
+# 🌿 Miriam Habit Tracker App
 
-A simple and elegant Habit Tracker application built using Flutter. This app helps users build good habits, track daily activities, and monitor their weekly progress.
+A simple and user-friendly Habit Tracker application built using Flutter. This app helps users build positive daily habits, track their progress, and maintain consistency in their everyday routines.
 
-## Features
+## ✨ Features
 
-- Add new habits
-- Edit existing habits
-- Delete habits
-- Categorize habits (Health, Fitness, Study, Personal)
-- Mark habits as completed
-- Daily progress tracking
-- Weekly progress overview
-- Daily streak counter
-- Local data storage using SharedPreferences
-- Clean and user-friendly interface
+- **Default Habits:** Drink Water, Daily Exercise, Read Books, and Morning Walk.
+- **Add Habits:** Create your own daily habits.
+- **Edit Habits:** Update existing habit details.
+- **Delete Habits:** Remove habits whenever needed.
+- **Categories:** Health, Fitness, Study, and Personal.
+- **Daily Tracking:** Mark habits as completed or incomplete.
+- **Daily Progress:** View completed habits and progress.
+- **Weekly Overview:** Track your habit activity over the last 7 days.
+- **Streak Tracking:** Monitor consecutive daily progress.
+- **Local Storage:** Save habit data using SharedPreferences.
+- **Clean UI:** Simple green-themed interface.
 
-## Screenshots
-
-### 1. Daily Journey
-![Daily Journey](screenshots/DailyJourney.png)
-
-### 2. Habit Tracker Home Screen
-![Home Screen](screenshots/first.png)
-
-### 3. Add New Habit
-![Add New Habit](screenshots/addnew_habit.png)
-
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Flutter
 - Dart
 - SharedPreferences
-- Material Design
+- Android Studio
+- Visual Studio Code
 
-## Getting Started
+## 📸 Screenshots
 
-Clone this repository:
+### Add New Habit
+![Add New Habit](screenshots/addnew_habit.png)
+
+### Daily Journey
+![Daily Journey](screenshots/DailyJourney.png)
+
+### Habit Tracker Home
+![Habit Tracker Home](screenshots/first.png)
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code or Android Studio
+
+### Installation
+
+1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/anuarul203-a11y/Habit_tracker_app.git
 ```
 
-Navigate to the project:
+2. Open the project folder:
 
 ```bash
 cd miriam_habit_tracker
 ```
 
-Install dependencies:
+3. Install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-Run the application:
+4. Run the application:
 
 ```bash
 flutter run
 ```
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 miriam_habit_tracker/
@@ -67,21 +76,26 @@ miriam_habit_tracker/
 │   └── main.dart
 ├── screenshots/
 │   ├── addnew_habit.png
-│   ├── first.png
-│   └── DaiilyJourney.png
+│   ├── DailyJourney.png
+│   └── first.png
+├── android/
+├── ios/
 ├── pubspec.yaml
 └── README.md
 ```
 
-## Developer
+## 👩‍💻 Developer
 
 **Miriam Anusha A**
 
-B.Tech – Information Technology
+B.Tech Information Technology
 
-V.S.B. Engineering College, Karur
+## 🎓 Internship Project
 
-## Internship Project
+VirtualWorks-Lab – Task 3
 
-Developed as part of the VirtualWorks-Lab Internship Program.
+**Project Name:** Habit Tracker App
 
+---
+
+Made with ❤️ using Flutter.
